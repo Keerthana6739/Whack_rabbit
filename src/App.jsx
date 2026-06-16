@@ -1,7 +1,6 @@
 import { Routes, Route } from "react-router-dom";
-import Index from "./components/Index";
-import Rabbit from "./components/Rabbit";
-
+import Index from "./components/index";
+import Rabbit from "./components/rabbit";
 function App() {
   return (
     <Routes>
