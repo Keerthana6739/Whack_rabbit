@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@keyframes rabbitPop {
+  0%,
+  100% {
+    bottom: -80px; /* Rabbit hidden inside the hole */
+  }
+
+  50% {
+    bottom: 20px; /* Rabbit pops out halfway */
+  }
+}
+
+.animate-rabbit {
+  position: absolute;
+  width: 90px;
+  animation: rabbitPop 3s infinite ease-in-out;
+}
